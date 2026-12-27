@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "platform": "windows-x64",
+  "components": [
+    {
+      "id": "codex",
+      "version": "0.180.0",
+      "bytes": 209374184,
+      "sha256": "d2a45511115ca306fe7827d55e202af3ac25a200962a6ac4cdbb35a621dcfa8b",
+      "url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-package-x86_64-pc-windows-msvc.tar.gz",
+      "verify": "https://api.github.com/repos/openai/codex/releases/tags/rust-v0.180.0",
+      "license": "https://github.com/openai/codex/blob/rust-v0.180.0/LICENSE"
+    },
+    {
+      "id": "node",
+      "version": "24.24.0",
+      "bytes": 37858374,
+      "sha256": "97cde0e6f2bfc44422cdb37ea507ca06f257b8bd70852ee532d44684e46561fc",
+      "url": "https://nodejs.org/dist/v24.24.0/node-v24.24.0-win-x64.zip",
+      "verify": "https://nodejs.org/dist/v24.24.0/SHASUMS256.txt",
+      "license": "https://github.com/nodejs/node/blob/v24.24.0/LICENSE"
+    },
+    {
+      "id": "deep-sky",
+      "version": "1.0.0",
+      "bytes": 2212872,
+      "sha256": "3c247e47b07f52da0feea3962064fd99cd6ada2ac615013c4073b5adcc4610bf",
+      "url": "https://raw.githubusercontent.com/wangqingli0216-gif/huadou-resources/main/deep-sky-v1.hdsky",
+      "credit": "NASA SVS, Ernie Wright (USRA), Gaia team/ESA. Adapted from Deep Star Maps 2020. No endorsement."
+    }
+  ]
+}
