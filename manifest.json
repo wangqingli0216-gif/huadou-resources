@@ -1,0 +1,13 @@
+{
+  "id": "deep-sky",
+  "version": "1.0.0",
+  "minClient": "0.70.110",
+  "file": "deep-sky-v1.hdsky",
+  "bytes": 2212872,
+  "sha256": "3c247e47b07f52da0feea3962064fd99cd6ada2ac615013c4073b5adcc4610bf",
+  "stars": 80000,
+  "format": "HDSKY001 + 80000 x (uint16LE x,y; RGB8; log intensity byte) + 1024x512 RGB8 diffuse",
+  "source": "https://science.nasa.gov/svs/deep-star-maps-2020/",
+  "credit": "NASA Scientific Visualization Studio, Ernie Wright (USRA), Deep Star Maps 2020, galactic 8K. Hipparcos-2, Tycho-2, Gaia DR2 (Gaia team/ESA), Yale BSC, UCAC3, XHIP. Adapted peak samples and tone-mapped diffuse light. No NASA endorsement.",
+  "terms": "https://science.nasa.gov/svs/svs-faq/"
+}
