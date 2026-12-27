@@ -1,0 +1,125 @@
+{
+  "channel": "public-stable",
+  "version": "0.73.3",
+  "platform": "windows-x64",
+  "notes": "修复旧版 HTTPS 连接问题，保留虚构渡口演示。签名校验与逐文件更新，原桌面、关联和右键入口随双程序一起切换或回滚。共享 Codex、Node 与星空 v1 保持不变。",
+  "files": [
+    {
+      "file": "画兜.exe",
+      "bytes": 15458816,
+      "sha256": "a87f31fd61cd38d4b2fac1fb7f35024dd721db20a65d2a6c8024f7fa66a9cd88",
+      "wire": 8619893,
+      "blob": "1dcef3e31741391a72704cd416035f5972c8d865ebcd69872bb41b6f4fe54b76"
+    },
+    {
+      "file": "画兜.exe.config",
+      "bytes": 302,
+      "sha256": "485ce3a5a98c7aec404071763579116372120d64bcc934d0822c677412a793d8",
+      "wire": 226,
+      "blob": "0ab842a7ee213db460cbae8949dc7bc9ff66eb0d90a8d092400e1a2f3dcab521"
+    },
+    {
+      "file": "画兜浏览器.exe",
+      "bytes": 62976,
+      "sha256": "6116a6d664e7cc953b0c58f940dfffb32eab1bbf63939500b4330cee446b0788",
+      "wire": 59792,
+      "blob": "706bb0e4b536ae6e29780c7c03e36763024917b93f8e57f1c11080533af85167"
+    },
+    {
+      "file": "画兜浏览器.exe.config",
+      "bytes": 302,
+      "sha256": "485ce3a5a98c7aec404071763579116372120d64bcc934d0822c677412a793d8",
+      "wire": 226,
+      "blob": "0ab842a7ee213db460cbae8949dc7bc9ff66eb0d90a8d092400e1a2f3dcab521"
+    },
+    {
+      "file": "使用说明.txt",
+      "bytes": 2240,
+      "sha256": "213c9c68fcffa5d1f8c99400e767f211571793c022ee0ef982241ff5547e3a36",
+      "wire": 1538,
+      "blob": "ddfd3b2b3091059cc15159308e0eb0d8cf94bc8f5d9fcdd0dffb30fe06b88bad"
+    },
+    {
+      "file": "components.json",
+      "bytes": 1342,
+      "sha256": "244c7bac4679fc06f253be09b014cc14a9cfa06c54f3787237257f4a7d0e3694",
+      "wire": 647,
+      "blob": "00a28ae4c88f7de51fe7d22d30365282bc7edad27ede2d2bc5817c287a1e12fd"
+    },
+    {
+      "file": "LobeHub-LICENSE.txt",
+      "bytes": 1365,
+      "sha256": "6b40532f2007f1eef4101cb03bf4bfe8223e7a98328ee175a33923fd4482d558",
+      "wire": 830,
+      "blob": "ba74bd38738ec43609a74ed6185c47f5a2cd8d22b0672a6198cedaebdbb0679c"
+    },
+    {
+      "file": "Microsoft.Web.WebView2.Core.dll",
+      "bytes": 649832,
+      "sha256": "e6c517412c245c0f0d65fc494d4f7bf883eba3cfd7023c3f66cc1fe774ec0a22",
+      "wire": 140970,
+      "blob": "d8349f7bb28d10f312221887ec0450f77347773afd1760f88d75ca9432fd84e3"
+    },
+    {
+      "file": "Microsoft.Web.WebView2.WinForms.dll",
+      "bytes": 39000,
+      "sha256": "362ede7adc427ff631cd313418d6d331c01eb1f7874a5ca54911130739792145",
+      "wire": 20210,
+      "blob": "34c3d29fe6e9cab5e479e84e0fb30570666cbd6c604fabdd44b39273ca0ae914"
+    },
+    {
+      "file": "WebView2-LICENSE.txt",
+      "bytes": 1487,
+      "sha256": "0af8f1b807512aae39c2ac1aa4d0cae65cabecb6fd554b8439a5162a0d6eca55",
+      "wire": 799,
+      "blob": "b2bd4ae2a0018c6c6a2918c391687ed96f25e78aa7264eb991c2323b6fa6ed35"
+    },
+    {
+      "file": "WebView2-NOTICE.txt",
+      "bytes": 3894,
+      "sha256": "106423785c5b7eba0a8e61d1837f2132e9c828e20ad530f565d981c1df60dd90",
+      "wire": 1237,
+      "blob": "b7f5719bc6a4329a6cd3f0a179fd53c2d2372a50ed8c3cf808758246c07aa600"
+    },
+    {
+      "file": "WebView2Loader.dll",
+      "bytes": 159848,
+      "sha256": "2f965e10aed3b356a408978a0e6d74eb86e3e722dd008fa9ad39f68884479e85",
+      "wire": 82389,
+      "blob": "ef8d540026df166ae2fdb0a45c15b39791fa5fc78d909b42c1c7f0702603b098"
+    },
+    {
+      "file": "运行组件/画兜页面.ico",
+      "bytes": 30967,
+      "sha256": "891bf056c083b5e0ce5f9c8b34261d8a96d3397c6691817104c3166fc02ad1ee",
+      "wire": 30677,
+      "blob": "5f082d777a8a340fc6161da63a736c11e7dc4f273fcf2b3f46bcf1ac407ee612"
+    },
+    {
+      "file": "运行组件/悬浮助手.ico",
+      "bytes": 45333,
+      "sha256": "283810ce722ffa34a57a47fb0f94d272c8ba0cc5bad688260fb0a1001ff15543",
+      "wire": 45082,
+      "blob": "13e32869253ad0a2a80d8a4db210d98da1e3fda5a6313261e4405926efc9c01c"
+    },
+    {
+      "file": "运行组件/HuadouQuickImageCommand.dll",
+      "bytes": 144896,
+      "sha256": "6ceacd87335c0c19d01650683d9e57db1eecd385491089206ee3a7a07a284a18",
+      "wire": 70804,
+      "blob": "39ad22e129bb500288531037250ee25a5c716b3836030584c7a448e6394d1003"
+    },
+    {
+      "file": "运行组件/HuadouQuickImageSelection.exe",
+      "bytes": 118784,
+      "sha256": "8d871a1609380270912d9dedb13b9003b84cee7a25df1ffeae48317244ef9d9e",
+      "wire": 60049,
+      "blob": "b8afd23d42bb6e8e185fbbb7a78f1a8fc14e106f6d48a3d3bb5cee71cf653401"
+    }
+  ],
+  "file": "Huadou-0.73.3-win-x64.zip",
+  "bytes": 9192536,
+  "sha256": "80658c74f8f02a08951bb7d74fe802b61e980999e4996f0a159f7d908ce2526b",
+  "updaterSHA256": "22beb7afe118476bf06d9d524ca73a756f726660a35faf0e7114b445a119d432",
+  "unpackedBytes": 16797004.0
+}
